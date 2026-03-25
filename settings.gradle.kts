@@ -1,0 +1,1 @@
+rootProject.name = "post_generic_java"

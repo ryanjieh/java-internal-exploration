@@ -1,0 +1,112 @@
+Classfile /mnt/c/Users/rwwj8/Documents/Documents 2025/post_generic_java/src/main/java/org/example/VTableDemo$Duck.class
+  Last modified Mar 22, 2026; size 772 bytes
+  MD5 checksum 65fe165d51d64ed9458c8c31919481c5
+  Compiled from "VTableDemo.java"
+class org.example.VTableDemo$Duck extends org.example.VTableDemo$Animal implements org.example.VTableDemo$Flyable,org.example.VTableDemo$Swimmable
+  minor version: 0
+  major version: 55
+  flags: (0x0020) ACC_SUPER
+  this_class: #5                          // org/example/VTableDemo$Duck
+  super_class: #6                         // org/example/VTableDemo$Animal
+  interfaces: 2, fields: 0, methods: 5, attributes: 3
+Constant pool:
+   #1 = Methodref          #6.#21         // org/example/VTableDemo$Animal."<init>":()V
+   #2 = Fieldref           #22.#23        // java/lang/System.out:Ljava/io/PrintStream;
+   #3 = String             #14            // land
+   #4 = Methodref          #24.#25        // java/io/PrintStream.println:(Ljava/lang/String;)V
+   #5 = Class              #26            // org/example/VTableDemo$Duck
+   #6 = Class              #29            // org/example/VTableDemo$Animal
+   #7 = Class              #31            // org/example/VTableDemo$Flyable
+   #8 = Class              #33            // org/example/VTableDemo$Swimmable
+   #9 = Utf8               <init>
+  #10 = Utf8               ()V
+  #11 = Utf8               Code
+  #12 = Utf8               LineNumberTable
+  #13 = Utf8               fly
+  #14 = Utf8               land
+  #15 = Utf8               swim
+  #16 = Utf8               quack
+  #17 = Utf8               SourceFile
+  #18 = Utf8               VTableDemo.java
+  #19 = Utf8               NestHost
+  #20 = Class              #35            // org/example/VTableDemo
+  #21 = NameAndType        #9:#10         // "<init>":()V
+  #22 = Class              #36            // java/lang/System
+  #23 = NameAndType        #37:#38        // out:Ljava/io/PrintStream;
+  #24 = Class              #39            // java/io/PrintStream
+  #25 = NameAndType        #40:#41        // println:(Ljava/lang/String;)V
+  #26 = Utf8               org/example/VTableDemo$Duck
+  #27 = Utf8               Duck
+  #28 = Utf8               InnerClasses
+  #29 = Utf8               org/example/VTableDemo$Animal
+  #30 = Utf8               Animal
+  #31 = Utf8               org/example/VTableDemo$Flyable
+  #32 = Utf8               Flyable
+  #33 = Utf8               org/example/VTableDemo$Swimmable
+  #34 = Utf8               Swimmable
+  #35 = Utf8               org/example/VTableDemo
+  #36 = Utf8               java/lang/System
+  #37 = Utf8               out
+  #38 = Utf8               Ljava/io/PrintStream;
+  #39 = Utf8               java/io/PrintStream
+  #40 = Utf8               println
+  #41 = Utf8               (Ljava/lang/String;)V
+{
+  org.example.VTableDemo$Duck();
+    descriptor: ()V
+    flags: (0x0000)
+    Code:
+      stack=1, locals=1, args_size=1
+         0: aload_0
+         1: invokespecial #1                  // Method org/example/VTableDemo$Animal."<init>":()V
+         4: return
+      LineNumberTable:
+        line 20: 0
+
+  public void fly();
+    descriptor: ()V
+    flags: (0x0001) ACC_PUBLIC
+    Code:
+      stack=0, locals=1, args_size=1
+         0: return
+      LineNumberTable:
+        line 22: 0
+
+  public void land();
+    descriptor: ()V
+    flags: (0x0001) ACC_PUBLIC
+    Code:
+      stack=2, locals=1, args_size=1
+         0: getstatic     #2                  // Field java/lang/System.out:Ljava/io/PrintStream;
+         3: ldc           #3                  // String land
+         5: invokevirtual #4                  // Method java/io/PrintStream.println:(Ljava/lang/String;)V
+         8: return
+      LineNumberTable:
+        line 25: 0
+        line 26: 8
+
+  public void swim();
+    descriptor: ()V
+    flags: (0x0001) ACC_PUBLIC
+    Code:
+      stack=0, locals=1, args_size=1
+         0: return
+      LineNumberTable:
+        line 28: 0
+
+  public void quack();
+    descriptor: ()V
+    flags: (0x0001) ACC_PUBLIC
+    Code:
+      stack=0, locals=1, args_size=1
+         0: return
+      LineNumberTable:
+        line 29: 0
+}
+SourceFile: "VTableDemo.java"
+NestHost: class org/example/VTableDemo
+InnerClasses:
+  static #27= #5 of #20;                  // Duck=class org/example/VTableDemo$Duck of class org/example/VTableDemo
+  static #30= #6 of #20;                  // Animal=class org/example/VTableDemo$Animal of class org/example/VTableDemo
+  static #32= #7 of #20;                  // Flyable=class org/example/VTableDemo$Flyable of class org/example/VTableDemo
+  static #34= #8 of #20;                  // Swimmable=class org/example/VTableDemo$Swimmable of class org/example/VTableDemo
